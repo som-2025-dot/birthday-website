@@ -47,13 +47,13 @@ for i in range(25):
     )
 
 # ---------- TITLE ----------
-st.title("🎂 Happy Birthday My Love ❤️")
+st.title("🎂 Happy Birthday Kid ❤️")
 st.write("Today is all about celebrating you ❤️")
 
 # ---------- SIDEBAR ----------
 menu = st.sidebar.radio(
 "Navigate",
-["Our Memories 📸","My Letter 💌","Reasons I Will Beat You 😤","Secret Surprise 🎁"]
+["Our Memories 📸","My Letter 💌","Reasons I Will Beat You 😤","Special Coupon 🎟️"]
 )
 
 # ---------- SLIDESHOW ----------
@@ -135,11 +135,16 @@ elif menu == "Reasons I Will Beat You 😤":
     for r in reasons:
         st.write("👉", r)
 
-# ---------- SURPRISE ----------
-elif menu == "Secret Surprise 🎁":
+# ---------- SPECIAL COUPON ----------
+elif menu == "Special Coupon 🎟️":
 
-    st.header("Click For A Surprise ❤️")
+    st.header("Special Coupon 🎟️")
 
-    if st.button("Open Surprise 🎁"):
-        st.balloons()
-        st.success("Will you go on a romantic date with me? 🌹")
+    st.balloons()
+
+    st.markdown("""
+## 🎁 Your Special Gift
+
+You can annoy me for 24 hours  
+*(as if you needed permission)* 😤❤️
+""")
